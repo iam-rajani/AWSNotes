@@ -26,4 +26,8 @@ They offer scalability and flexibility so you can expand storage capacity as nee
 1. **AWS Storage Gateway** --> A fully managed, hybrid-cloud storage service that provides on-premises access to virtually unlimited cloud storage.
 
 2. **AWS Elastic Disaster Recovery** --> A fully managed service that streamlines the recovery of your physical, virtual, and cloud-based servers into AWS.
+========================================================================================
+- Amazon S3 excels at scalable object storage for web assets backups and more.
+- Amazon EBS provides block level storage needed for EC2 instances and databases.
+- Amazon EFS offers managed shared file systems from workloads that require rapid simultaneous access to files.
 
